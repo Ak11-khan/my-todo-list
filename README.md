@@ -1,5 +1,7 @@
 # My To-Do List
 
+[![Tests](https://github.com/Ak11-khan/my-todo-list/actions/workflows/tests.yml/badge.svg)](https://github.com/Ak11-khan/my-todo-list/actions/workflows/tests.yml)
+
 A small to-do list built with plain HTML, CSS and JavaScript. No frameworks and no build step.
 
 ![To-do app screenshot](screenshot.png)
