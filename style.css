@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f3e3ff, #ffe0f0);
+  color: #3a2a4a;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(139, 47, 201, 0.15);
+}
+
+h1 {
+  margin: 0;
+  color: #8b2fc9;
+}
+
+.subtitle {
+  margin: 4px 0 20px;
+  color: #8a7a99;
+}
+
+/* Add task form */
+.task-form {
+  display: flex;
+  gap: 8px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e6d5f5;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.task-form input:focus {
+  outline: none;
+  border-color: #8b2fc9;
+}
+
+.task-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #8b2fc9;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background: #7424ab;
+}
+
+/* Filter buttons */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 10px;
+}
+
+.filter {
+  padding: 6px 14px;
+  border: 2px solid #e6d5f5;
+  border-radius: 20px;
+  background: #fff;
+  color: #8b2fc9;
+  cursor: pointer;
+}
+
+.filter.active {
+  background: #e0218a;
+  border-color: #e0218a;
+  color: #fff;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #f0e6f8;
+}
+
+.task input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #e0218a;
+  cursor: pointer;
+}
+
+.task-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+.task.done .task-text {
+  text-decoration: line-through;
+  color: #b3a6bf;
+}
+
+.delete-button {
+  border: none;
+  background: none;
+  color: #c9b8d8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  color: #e0218a;
+}
+
+.empty {
+  text-align: center;
+  color: #b3a6bf;
+  padding: 20px 0;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #8a7a99;
+}
+
+.link-button {
+  border: none;
+  background: none;
+  color: #e0218a;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
